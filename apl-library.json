@@ -1,0 +1,20 @@
+{
+  "name": "numkong",
+  "package": "numkong",
+  "version": "1.0.0",
+  "title": "مكتبة numkong — مكتبة numkong للغة APL للغة APL",
+  "description": "مكتبة numkong للغة APL. كلمات عربية للغة APL تلف حزمة numkong.",
+  "entry": "numkong_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "numkong"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "numkong"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-numkong"
+}
