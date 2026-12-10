@@ -3,7 +3,7 @@
  "package": "numkong",
  "version": "1.0.0",
  "title": "مكتبة numkong للغة APL",
- "description": "مكتبة numkong للغة APL. كلمات عربية للغة APL تلف حزمة numkong.",
+ "description": "عمليات رياضية وجبر خطي محمولة بأسماء عربية: المصفوفات المعبّأة ونوى SIMD.",
  "entry": "numkong_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
